@@ -1,0 +1,27 @@
+===== SYSTEM REPORT =====
+
+Computer Name:
+DESKTOP-IT01
+
+Operating System:
+Windows 11 Pro
+
+Processor:
+Intel Core i5-12400
+
+RAM:
+16 GB
+
+Disk Usage:
+
+Drive C:
+Total: 476 GB
+Free: 220 GB
+
+Top Processes:
+
+chrome.exe
+Code.exe
+explorer.exe
+powershell.exe
+Taskmgr.exe
