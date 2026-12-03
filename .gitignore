@@ -1,0 +1,6 @@
+# Files created by running the toolkit
+Logs/Toolkit-Log.txt
+Reports/HealthCheck_*
+Reports/SystemReport_20*
+Reports/UserCreation_*
+Reports/AD-*
