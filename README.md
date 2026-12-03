@@ -76,7 +76,7 @@ IT-Automation-Scripts/
 ├── Scripts/    scripts and Lib/Toolkit.Common.ps1
 ├── Tests/      Pester tests
 ├── Input/      sample Users.csv
-├── Reports/    generated reports (two old sample reports are kept)
+├── Reports/    generated reports (one sample report is kept)
 ├── Logs/       generated log (a sample log is kept)
 └── README.md
 ```
